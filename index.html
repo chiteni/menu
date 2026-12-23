@@ -3,28 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#263e32">
-<title>Bayt Zaytoun | Menu</title>
+<meta name="theme-color" content="#244638">
+<title>Free Digital Menu &amp; Restaurant Website in Koura, Lebanon | KouraMenu</title>
+<meta name="description" content="KouraMenu by KouraWeb offers a free one-page digital restaurant menu for restaurants in Koura, Lebanon. Send your restaurant name, logo and menu. منيو إلكتروني مجاني لكل مطعم في الكورة.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://menu.koura.tech/">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KouraMenu">
+<meta property="og:title" content="Your menu. Online. FREE. | KouraMenu">
+<meta property="og:description" content="One free digital menu page for every restaurant in Koura, Lebanon. Send us your name, logo and menu.">
+<meta property="og:url" content="https://menu.koura.tech/">
+<meta property="og:image" content="https://menu.koura.tech/assets/hero.webp">
+<meta property="og:image:alt" content="A mobile digital menu at a Lebanese restaurant table">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free digital menus for restaurants in Koura">
+<meta name="twitter:description" content="Your menu. Online. Free. A local initiative by KouraWeb.">
+<meta name="twitter:image" content="https://menu.koura.tech/assets/hero.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://menu.koura.tech/#website","url":"https://menu.koura.tech/","name":"KouraMenu","inLanguage":["en","ar"]},{"@type":"Service","@id":"https://menu.koura.tech/#service","name":"Free one-page digital restaurant menu","alternateName":"منيو إلكتروني مجاني لمطاعم الكورة","serviceType":"Digital restaurant menu website","url":"https://menu.koura.tech/","provider":{"@type":"Organization","name":"KouraWeb","telephone":"+96179177905","url":"https://www.koura.tech/"},"areaServed":{"@type":"AdministrativeArea","name":"Koura District, North Lebanon, Lebanon"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://menu.koura.tech/","description":"One free digital menu page for each restaurant located in Koura. Restaurant name, logo and menu required."}}]}
+</script>
 <link rel="stylesheet" href="style.css">
-<script src="menu-data.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to menu</a>
+<a class="skip" href="#main" data-ar="انتقل إلى المحتوى">Skip to content</a>
 <header class="header">
-  <div class="header-inner">
-    <a href="#" class="brand" aria-label="Bayt Zaytoun - Home"><span class="brand-mark" aria-hidden="true">Z</span><span><strong id="brandName">Bayt Zaytoun</strong><small>LEBANESE KITCHEN</small></span></a>
-    <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="nav" aria-label="Menu categories"></nav>
-    <a class="whatsapp-header" data-whatsapp="header" href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp"><span>WhatsApp</span><svg class="whatsapp-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true" focusable="false"><path d="M20.95 11.75a9 9 0 0 1-13.4 7.85l-4.5 1.2 1.2-4.36a9 9 0 1 1 16.7-4.69Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.82 7.19c-.25-.55-.47-.57-.72-.58h-.62c-.22 0-.56.08-.84.4-.3.32-1.1 1.08-1.1 2.63 0 1.55 1.13 3.05 1.29 3.27.16.2 2.2 3.36 5.31 4.71.74.32 1.32.51 1.77.66.75.23 1.43.2 1.96.12.6-.09 1.85-.76 2.11-1.49.27-.73.27-1.36.19-1.49-.08-.13-.29-.2-.6-.36-.32-.16-1.86-.91-2.15-1.02-.29-.1-.5-.15-.72.16-.21.31-.81 1.02-1 1.23-.18.22-.36.24-.68.08-.31-.16-1.31-.48-2.5-1.55-.92-.82-1.55-1.84-1.73-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.55.15-.18.21-.31.31-.52.1-.22.05-.4-.03-.56-.08-.15-.69-1.67-.86-2.35Z" fill="currentColor" transform="translate(1.1 .2) scale(.88)"/></svg></a>
+ <div class="wrap header-inner">
+  <a class="brand" href="#top" aria-label="KouraMenu home"><span class="brand-mark" aria-hidden="true">K<span>.</span></span><span><strong>Koura<span>Menu</span></strong><small data-ar="مبادرة من KouraWeb">BY KOURAWEB</small></span></a>
+  <div class="header-actions">
+   <button class="language" id="language" type="button" aria-label="Switch to Arabic">العربية</button>
+   <a class="button header-cta" data-whatsapp href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer"><svg class="wa-symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.9a8.8 8.8 0 0 1-13.1 7.7L3 21l1.4-4.6a8.8 8.8 0 1 1 16.4-4.5Z"/><path d="M8 7.4c-.5.2-1.2 1.1-.9 2.4.6 2.9 3.3 5.5 6.3 6.3 1.2.3 2.4-.2 2.8-1.1.2-.5.2-.7-.2-.9l-2.4-1.1c-.3-.1-.5 0-.8.3l-.7.8c-1.6-.7-2.7-1.8-3.4-3.4l.8-.8c.2-.2.3-.5.2-.8L9 7.6c-.2-.3-.6-.4-1-.2Z"/></svg><span data-ar="احصل على منيو مجاني">Get a free menu</span></a>
   </div>
+ </div>
 </header>
-<main id="main" tabindex="-1">
- <section id="view" aria-live="polite"></section>
+<main id="main">
+ <section class="hero" id="top">
+  <div class="wrap hero-grid">
+   <div class="hero-copy">
+    <p class="location" data-ar="لكل مطعم في الكورة، لبنان">FOR RESTAURANTS IN KOURA, LEBANON</p>
+    <h1><span data-ar="منيو مطعمك.">Your menu.</span><span data-ar="أونلاين.">Online.</span><em data-ar="مجاناً.">Free.</em></h1>
+    <p class="lead" data-ar="صفحة منيو إلكترونية مجانية لكل مطعم في الكورة، من KouraWeb. أرسل لنا اسم مطعمك، الشعار والمنيو، ونحن نجهّز صفحتك.">One free digital menu page for every restaurant in Koura, by KouraWeb. Send your restaurant name, logo and menu. We'll create your page.</p>
+    <a class="button primary" data-whatsapp href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer"><svg class="wa-symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.9a8.8 8.8 0 0 1-13.1 7.7L3 21l1.4-4.6a8.8 8.8 0 1 1 16.4-4.5Z"/><path d="M8 7.4c-.5.2-1.2 1.1-.9 2.4.6 2.9 3.3 5.5 6.3 6.3 1.2.3 2.4-.2 2.8-1.1.2-.5.2-.7-.2-.9l-2.4-1.1c-.3-.1-.5 0-.8.3l-.7.8c-1.6-.7-2.7-1.8-3.4-3.4l.8-.8c.2-.2.3-.5.2-.8L9 7.6c-.2-.3-.6-.4-1-.2Z"/></svg><span data-ar="اطلب منيوك المجاني عبر واتساب">Claim your free menu on WhatsApp</span></a>
+   </div>
+   <div class="hero-art">
+    <img src="assets/hero.webp" alt="Smartphone displaying a digital restaurant menu on a Lebanese dining table" width="768" height="512" fetchpriority="high" data-alt-ar="هاتف يعرض منيو إلكترونياً على مائدة لبنانية">
+    <div class="hero-caption"><span data-ar="منيو إلكتروني">DIGITAL MENU</span><strong data-ar="مجاني">FREE</strong></div>
+   </div>
+  </div>
+ </section>
+ <section class="offer-strip" aria-label="Offer"><div class="wrap strip-inner"><strong data-ar="مطاعم الكورة تستحق أن تكون أونلاين.">Koura's restaurants deserve to be online.</strong><span data-ar="صفحة واحدة مجاناً لكل مطعم.">One free page per restaurant.</span></div></section>
+ <section class="wrap campaign" aria-labelledby="offer-heading">
+  <div class="poster">
+   <img src="assets/owner.webp" alt="A local restaurant owner welcoming customers" loading="lazy" width="768" height="512" data-alt-ar="صاحب مطعم محلي يستقبل الزبائن">
+   <div class="poster-copy"><small data-ar="مبادرة محلية من KouraWeb">A LOCAL INITIATIVE BY KOURAWEB</small><h2 data-ar="مطعمك يستحق منيو يليق فيه.">Your restaurant deserves a menu to match.</h2></div>
+  </div>
+  <div class="campaign-copy">
+   <p class="kicker" data-ar="العرض">THE OFFER</p>
+   <h2 id="offer-heading" data-ar="منيو إلكتروني مجاني. بكل بساطة.">A free restaurant menu website. It's that simple.</h2>
+   <p data-ar="إذا كان مطعمك موجوداً في الكورة، نجهّز لك صفحة ويب واحدة لعرض المنيو، بحيث يستطيع زبائنك تصفّح الأصناف والأسعار من هواتفهم.">If your restaurant is located in Koura, we'll prepare one free web page for your menu, so customers can browse your dishes and prices from their phones.</p>
+   <a class="text-link" href="#apply" data-ar="ماذا عليك أن ترسل؟">What do you need to send? ↓</a>
+  </div>
+ </section>
+ <section id="apply" class="requirements">
+  <div class="wrap">
+   <div class="section-head"><p class="kicker" data-ar="ثلاثة أشياء فقط">JUST THREE THINGS</p><h2 data-ar="أرسلها إلينا. ونحن نهتم بالباقي.">Send us these. We'll do the rest.</h2></div>
+   <div class="require-grid">
+    <article class="require-card"><span class="require-icon" aria-hidden="true">≡</span><h3 data-ar="المنيو">Your menu</h3><p data-ar="قائمة الطعام والأسعار كما هي عندك.">Your current menu, with items and prices.</p></article>
+    <article class="require-card"><span class="require-icon" aria-hidden="true">◈</span><h3 data-ar="الشعار">Your logo</h3><p data-ar="صورة شعار مطعمك.">An image of your restaurant's logo.</p></article>
+    <article class="require-card"><span class="require-icon" aria-hidden="true">Aa</span><h3 data-ar="اسم المطعم">Your restaurant name</h3><p data-ar="الاسم الذي تريد أن يظهر على الصفحة.">The name you want displayed on your page.</p></article>
+   </div>
+   <div class="apply-panel"><div><strong data-ar="جاهز لتبدأ؟">Ready to get started?</strong><p data-ar="أرسل المعلومات الثلاثة عبر واتساب.">Send those three things to us on WhatsApp.</p></div><a class="button primary" data-whatsapp href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer"><svg class="wa-symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.9a8.8 8.8 0 0 1-13.1 7.7L3 21l1.4-4.6a8.8 8.8 0 1 1 16.4-4.5Z"/><path d="M8 7.4c-.5.2-1.2 1.1-.9 2.4.6 2.9 3.3 5.5 6.3 6.3 1.2.3 2.4-.2 2.8-1.1.2-.5.2-.7-.2-.9l-2.4-1.1c-.3-.1-.5 0-.8.3l-.7.8c-1.6-.7-2.7-1.8-3.4-3.4l.8-.8c.2-.2.3-.5.2-.8L9 7.6c-.2-.3-.6-.4-1-.2Z"/></svg><span data-ar="أرسل المنيو والشعار والاسم">Send my menu, logo &amp; name</span></a></div>
+  </div>
+ </section>
+ <section class="second-poster">
+  <div class="wrap second-grid">
+   <div class="second-copy"><p class="kicker" data-ar="من مطعمك إلى شاشة زبائنك">FROM YOUR RESTAURANT TO THEIR SCREEN</p><h2 data-ar="منيوك في جيب كل زبون.">Your menu in every customer's pocket.</h2><p data-ar="صفحة سهلة التصفّح من الهاتف، تعرض منيو مطعمك بطريقة واضحة وأنيقة.">A mobile-friendly page that presents your restaurant's menu clearly and beautifully.</p><a class="button outline" data-whatsapp href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer" data-ar="احصل على صفحتك المجانية">Get your free page</a></div>
+   <div class="second-image"><img src="assets/qr.webp" alt="Digital menu on a phone beside food at a restaurant" data-alt-ar="منيو إلكتروني على هاتف بجانب أطباق الطعام" loading="lazy" width="768" height="512"><span data-ar="منيو مجاني. لمطاعم الكورة.">Free menus. For Koura.</span></div>
+  </div>
+ </section>
+ <section id="demos" class="wrap demos">
+  <div class="section-head"><p class="kicker" data-ar="شاهد كيف يبدو المنيو">SEE HOW YOUR MENU COULD LOOK</p><h2 data-ar="جرّب أربعة نماذج.">Explore our four menu demos.</h2><p data-ar="اختر اللغة واستعرض المنيو أو نموذج الطلب والتوصيل.">Choose your language and try a digital menu or the ordering and delivery demo.</p></div>
+  <div class="demo-grid">
+   <a class="demo-card" href="demos/menu-en/index.html"><div class="demo-art"><div class="demo-phone"><div class="demo-top"><span>Bayt Zaytoun</span><i>☏</i></div><img src="demos/menu-en/assets/food-0.webp" alt="" loading="lazy"><div class="demo-phone-body"><strong>Explore our menu</strong><div class="mini-food"><img src="demos/menu-en/assets/food-1.webp" alt="" loading="lazy"><img src="demos/menu-en/assets/food-2.webp" alt="" loading="lazy"></div></div></div></div><div class="demo-info"><div><h3 data-ar="منيو إلكتروني">Digital menu</h3><p>English · LTR</p></div><b class="demo-link" data-ar="عرض النموذج">View demo</b></div></a>
+   <a class="demo-card" href="demos/menu-ar/index.html"><div class="demo-art"><div class="demo-phone arabic-phone" dir="rtl"><div class="demo-top"><span>بيت زيتون</span><i>☏</i></div><img src="demos/menu-ar/assets/food-0.webp" alt="" loading="lazy"><div class="demo-phone-body"><strong>تصفّح المنيو</strong><div class="mini-food"><img src="demos/menu-ar/assets/food-1.webp" alt="" loading="lazy"><img src="demos/menu-ar/assets/food-2.webp" alt="" loading="lazy"></div></div></div></div><div class="demo-info"><div><h3 data-ar="منيو إلكتروني">Digital menu</h3><p>العربية · RTL</p></div><b class="demo-link" data-ar="عرض النموذج">View demo</b></div></a>
+   <a class="demo-card" href="demos/delivery/index.html"><div class="demo-art delivery-art"><div class="demo-phone"><div class="demo-top"><span>Bayt Zaytoun</span><i>2</i></div><img src="demos/delivery/assets/food-3.webp" alt="" loading="lazy"><div class="demo-phone-body"><strong>Your basket</strong><div class="mini-order"><span>Shawarma wrap</span><b>+ 1 −</b></div><div class="mini-action">Delivery • Order</div></div></div></div><div class="demo-info"><div><h3 data-ar="منيو مع طلب وتوصيل">Menu &amp; delivery</h3><p>English · LTR</p></div><b class="demo-link" data-ar="عرض النموذج">View demo</b></div></a>
+   <a class="demo-card" href="demos/delivery/arabic.html"><div class="demo-art delivery-art"><div class="demo-phone arabic-phone" dir="rtl"><div class="demo-top"><span>بيت زيتون</span><i>2</i></div><img src="demos/delivery/assets/food-3.webp" alt="" loading="lazy"><div class="demo-phone-body"><strong>سلّة الطلبات</strong><div class="mini-order"><span>شاورما دجاج</span><b>+ 1 −</b></div><div class="mini-action">توصيل • اطلب</div></div></div></div><div class="demo-info"><div><h3 data-ar="منيو مع طلب وتوصيل">Menu &amp; delivery</h3><p>العربية · RTL</p></div><b class="demo-link" data-ar="عرض النموذج">View demo</b></div></a>
+  </div>
+  <p class="demo-note" data-ar="هذه نماذج توضيحية؛ المنيو المجاني هو صفحة عرض واحدة لكل مطعم في الكورة.">These are demonstration menus. The free offer is one digital menu display page per restaurant in Koura.</p>
+ </section>
 </main>
-<footer id="footer"><div><strong id="footerName">Bayt Zaytoun</strong><p id="footerCuisine">Lebanese Kitchen</p></div><div id="contact"><strong>Contact us</strong><p id="contactInfo"></p><a class="footer-whatsapp" data-whatsapp="contact" href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp">WhatsApp · <bdi data-whatsapp-phone>+961 79 17 79 05</bdi> ↗</a></div><a href="#categories">Menu ↑</a><small>© <span id="year"></span> <span id="footerEnglish">Bayt Zaytoun</span> · Menu<span class="koura-credit">Powered by <strong>KouraWeb</strong> · <a data-whatsapp="developer" href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer">WhatsApp <bdi data-whatsapp-phone>+961 79 17 79 05</bdi> ↗</a></span></small></footer>
-<dialog id="orderDialog"><button type="button" class="close-dialog" aria-label="Close">×</button><h2 id="orderTitle">Order from Bayt Zaytoun</h2><p id="orderMessage"></p><button type="button" class="primary" id="dialogOkay">OK</button></dialog>
-<a class="whatsapp-float" data-whatsapp="floating" href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp" title="Contact on WhatsApp"><svg class="whatsapp-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true" focusable="false"><path d="M20.95 11.75a9 9 0 0 1-13.4 7.85l-4.5 1.2 1.2-4.36a9 9 0 1 1 16.7-4.69Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.82 7.19c-.25-.55-.47-.57-.72-.58h-.62c-.22 0-.56.08-.84.4-.3.32-1.1 1.08-1.1 2.63 0 1.55 1.13 3.05 1.29 3.27.16.2 2.2 3.36 5.31 4.71.74.32 1.32.51 1.77.66.75.23 1.43.2 1.96.12.6-.09 1.85-.76 2.11-1.49.27-.73.27-1.36.19-1.49-.08-.13-.29-.2-.6-.36-.32-.16-1.86-.91-2.15-1.02-.29-.1-.5-.15-.72.16-.21.31-.81 1.02-1 1.23-.18.22-.36.24-.68.08-.31-.16-1.31-.48-2.5-1.55-.92-.82-1.55-1.84-1.73-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.55.15-.18.21-.31.31-.52.1-.22.05-.4-.03-.56-.08-.15-.69-1.67-.86-2.35Z" fill="currentColor" transform="translate(1.1 .2) scale(.88)"/></svg></a>
-<noscript>Please enable JavaScript to view the menu.</noscript>
+<footer><div class="wrap footer-inner"><div><strong>KouraMenu</strong><p data-ar="منيو إلكتروني مجاني لمطاعم الكورة، لبنان.">Free digital restaurant menus in Koura, Lebanon.</p></div><a data-whatsapp href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer"><strong>Powered by KouraWeb</strong><span class="footer-phone">WhatsApp · +961 79 17 79 05</span></a></div></footer>
+<a class="floating-wa" data-whatsapp href="https://wa.me/96179177905" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp KouraWeb" title="WhatsApp KouraWeb"><svg class="wa-symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.9a8.8 8.8 0 0 1-13.1 7.7L3 21l1.4-4.6a8.8 8.8 0 1 1 16.4-4.5Z"/><path d="M8 7.4c-.5.2-1.2 1.1-.9 2.4.6 2.9 3.3 5.5 6.3 6.3 1.2.3 2.4-.2 2.8-1.1.2-.5.2-.7-.2-.9l-2.4-1.1c-.3-.1-.5 0-.8.3l-.7.8c-1.6-.7-2.7-1.8-3.4-3.4l.8-.8c.2-.2.3-.5.2-.8L9 7.6c-.2-.3-.6-.4-1-.2Z"/></svg></a>
+<noscript><p class="wrap">Contact KouraWeb on WhatsApp at +961 79 17 79 05. / تواصل معنا عبر واتساب للحصول على منيو مجاني.</p></noscript>
 </body>
 </html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta name="robots" content="noindex, follow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#263e32"><title>Bayt Zaytoun | Order online</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/menu-data.js" defer></script><script src="js/i18n.js" defer></script><script src="js/cart.js" defer></script><script src="js/app.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="wrap head-inner">
+<a class="brand" href="#top"><span class="brand-mark" id="brandMark" aria-hidden="true">Z</span><span><strong data-brand></strong><small data-t="cuisine"></small></span></a>
+<nav class="head-links"><a href="#top" data-t="home"></a><a href="#menu" data-t="menu"></a><a href="#contact" data-t="contact"></a></nav>
+<a class="language" id="languageLink" href="arabic.html" data-t="language"></a>
+<button type="button" class="basket-button" data-open-basket data-aria="basket"><span class="basket-label" data-t="basket"></span><span class="basket-count" data-count>0</span></button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow reveal" data-t="cuisine"></div><h1 class="reveal" style="--delay:80ms" data-t="headline"></h1><p class="reveal" style="--delay:160ms" data-t="tagline"></p><a href="#menu" class="primary reveal" style="--delay:240ms"><span data-t="browse"></span> ↓</a></div><div class="hero-media"><img src="assets/food-0.webp" alt="Lebanese mezze platter"></div></div></section>
+<div class="categorybar"><nav id="categoryNav" class="wrap" aria-label="Menu categories"></nav></div>
+<section id="menu" class="menu-area wrap"><div class="menu-heading"><h2 data-t="sectionTitle"></h2><input type="search" id="search" class="search" data-placeholder="search" data-aria="search"></div><div class="category-gallery" id="categoryGallery"></div><div id="menuSections"></div></section>
+</main>
+<footer class="footer" id="contact"><div class="wrap"><div class="footer-grid"><div><h2 data-brand></h2><p data-t="cuisine"></p></div><div><p data-t="support"></p><div class="credit"><span data-t="powered"></span><a id="developerLink" target="_blank" rel="noopener noreferrer"><strong id="developerName"></strong> · <span class="phone" id="developerPhone"></span> ↗</a></div></div></div><p id="demoNotice" class="demo" data-t="demo"></p></div></footer>
+<button type="button" class="float-basket" id="floatingBasket" data-open-basket hidden><span data-t="basket"></span><span class="basket-count" data-count>0</span></button>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog class="drawer" id="basketDrawer" aria-labelledby="drawerTitle">
+<header class="drawer-head"><h2 id="drawerTitle" data-t="basket"></h2><button type="button" class="icon-button" id="closeBasket" data-aria="close">×</button></header>
+<div class="drawer-body">
+<div id="basketView">
+<div class="cart-empty" id="cartEmpty"><h3 data-t="empty"></h3><p data-t="emptyInfo"></p><button type="button" class="secondary" id="continueShopping" style="margin-top:18px" data-t="continue"></button></div>
+<div id="cartLines" aria-live="polite"></div>
+<form class="order-form" id="orderForm" hidden>
+<fieldset><legend data-t="type"></legend><div class="mode"><label><input type="radio" name="mode" value="pickup" checked><span data-t="pickup"></span></label><label><input type="radio" name="mode" value="delivery"><span data-t="delivery"></span></label></div></fieldset>
+<div id="deliveryFields" hidden><div class="field"><label for="area" data-t="area"></label><select id="area"></select></div><div class="field"><label for="address" data-t="address"></label><textarea id="address" data-placeholder="addressHint" maxlength="300"></textarea></div></div>
+<div class="fields-two"><div class="field"><label for="customerName" data-t="name"></label><input id="customerName" autocomplete="name" maxlength="80"></div><div class="field"><label for="customerPhone" data-t="phone"></label><input id="customerPhone" type="tel" autocomplete="tel" maxlength="40"></div></div>
+<div class="field"><label for="notes" data-t="notes"></label><textarea id="notes" maxlength="250"></textarea></div>
+<div class="totals"><div class="sum-row"><span data-t="subtotal"></span><strong id="subtotal"></strong></div><div class="sum-row"><span data-t="fee"></span><strong id="fee"></strong></div><div class="sum-row total"><span data-t="total"></span><strong id="total"></strong></div><p id="feeNote" class="fee-note" data-t="feeNote"></p><p id="feeConfirm" class="fee-note" data-t="feeConfirm" hidden></p></div>
+<button type="submit" class="primary wide" data-t="review"></button><button type="button" class="clear" id="clearBasket" data-t="clear"></button>
+</form></div>
+<div id="reviewView" hidden><p data-t="confirmInfo"></p><pre class="review-text" id="reviewText"></pre><a class="primary whatsapp wide" id="sendWhatsApp" target="_blank" rel="noopener noreferrer" data-t="whatsapp"></a><p id="noPhone" class="checkout-note" data-t="noPhone" hidden></p><p class="checkout-note" data-t="sendNote"></p><button class="secondary wide" type="button" id="editOrder" data-t="edit"></button></div>
+</div></dialog>
+<noscript>Please enable JavaScript to use the menu.</noscript>
+<a href="../../index.html#demos" style="position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:35;background:#263e32;color:white;padding:7px 15px;border-radius:40px;text-decoration:none;font:700 15px Arial,sans-serif;box-shadow:0 3px 18px #0003">KouraMenu demos</a></body></html>
